@@ -1,13 +1,53 @@
 a{
     text-decoration: none;
 }
+nav{
+    background-color:orchid;
+}
+nav a:hover{
+    background-color: white
+}
 nav a{
+  color: black;
+  flex: 1;
+  text-align:center;
+  padding:5px;
+  transition:0.5s
 }
 .container{
     display: flex;
 }
-
-#banner{
+.center{
+    justify-content: center;
+    align-items: center;
+}
+#banner img{
     width: 100%;
     height: 200px;
+    flex: 1;
+}
+#info{
+    margin: 10px;
+    padding: 10px;
+}
+body{
+    background-color: pink;
+}
+#mid{
+    flex: 3;
+    margin: 10px;
+    padding: 10px;
+}
+#left img{
+    width: 100%;
+    flex: 1;
+}
+#right img{
+    width: 80%;
+    flex: 2;
+}
+#bottom{
+    flex: 1;
+    width: fit-content;
+    height: 150px;
 }
