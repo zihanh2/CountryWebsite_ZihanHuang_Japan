@@ -13,6 +13,7 @@ nav a{
   text-align:center;
   padding:5px;
   transition:0.5s
+  
 }
 .container{
     display: flex;
@@ -20,6 +21,10 @@ nav a{
 .center{
     justify-content: center;
     align-items: center;
+}
+
+.column{
+  flex-direction: column;
 }
 #banner img{
     width: 100%;
@@ -34,7 +39,7 @@ body{
     background-color: pink;
 }
 #mid{
-    flex: 3;
+    flex: 4;
     margin: 10px;
     padding: 10px;
 }
@@ -44,7 +49,22 @@ body{
 }
 #right img{
     width: 80%;
-    flex: 2;
+    flex: 3;
+}
+#cultRight img{
+    flex: 3;
+    width: 250px;
+    height: 100px;
+}
+#histRight img{
+    flex: 3;
+    width: 200px;
+    height: 350px;
+}
+#landRight img{
+    flex: 3;
+    width: 250px;
+    height: 100px;
 }
 #bottom{
     flex: 1;
